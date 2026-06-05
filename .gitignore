@@ -1,0 +1,11 @@
+.venv/
+
+.vscode/
+
+data/cars/
+data/no cars/
+
+car_model_float.tflite
+car_model.keras
+car_model.tflite
+model.h
